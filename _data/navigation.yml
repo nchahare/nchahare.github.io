@@ -1,0 +1,14 @@
+- name: /home
+  link: /
+
+- name: /journal
+  link: /journal/
+
+- name: /publications
+  link: /publications/
+
+- name: /cv
+  link: /cv/
+
+- name: /media
+  link: /media/

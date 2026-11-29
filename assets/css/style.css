@@ -1,0 +1,93 @@
+/* Dark theme overrides. These live here rather than in simple.css so that
+   updating the vendored library does not wipe them. style.css is loaded
+   after simple.css, so these win. */
+@media (prefers-color-scheme: dark) {
+  :root,
+  ::backdrop {
+    --bg: #0f0f0f;
+    --accent-bg: #0f0f0f;
+    --text: #e4e4e4;
+    --accent: #ffb454;
+    --accent-hover: #ffd8a8;
+    --code: #d99a6c;
+    --disabled: #1c1c1c;
+  }
+}
+
+.post-link {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.meta {
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.blog-item {
+  margin-bottom: 4rem;
+}
+
+nav a.current {
+  color: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+.medium {
+  font-size: 1.4rem;
+}
+
+.small {
+  font-size: 1rem;
+}
+
+.icon {
+  vertical-align: sub;
+  padding-right: .25rem;
+  display: inline-block;
+  width: 1em;
+  height: 1.3em;
+  margin-right: 0.2rem;
+  stroke-width: 0;
+  stroke: currentColor;
+  fill: currentColor;
+}
+
+.image-gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  padding: 4px;
+  gap: 10px;
+}
+
+@media (max-width: 767px) {
+  .image-gallery {
+    grid-template-columns: repeat(1, 1fr);
+    justify-items: center;
+  }
+  
+  .image-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .img-gallery {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+}
+
+.img-gallery {
+  transition: all 0.3s ease-in-out;
+}
+
+.img-gallery:hover {
+  transform: scale(1.05);
+}

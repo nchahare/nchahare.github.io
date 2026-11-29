@@ -1,0 +1,83 @@
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your whole blog, values
+# which you are expected to set up once and rarely edit after that. If you find
+# yourself editing this file very often, consider using Jekyll's data files
+# feature for the data you need to update frequently.
+#
+# For technical reasons, this file is *NOT* reloaded automatically when you use
+# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+#
+# If you need help with YAML syntax, here are some quick references for you:
+# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
+# https://learnxinyminutes.com/docs/yaml/
+#
+# Site settings
+# These are used to personalize your new site. If you look in the HTML files,
+# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
+# You can create any custom variable you would like, and they will be accessible
+# in the templates via {{ site.myvariable }}.
+
+title: Nimesh Chahare
+description: >- # this means to ignore newlines until "baseurl:"
+  Nimesh Chahare is a postdoctoral fellow at EMBL Barcelona studying how physical forces shape tissues at different scales.
+baseurl: # the subpath of your site, e.g. /blog
+url: "https://jexpnimesh.com" # the base hostname & protocol for your site; must match CNAME, no trailing slash
+
+
+
+# Build settings
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# SEO Stuff
+author: Nimesh Chahare
+summary: Nimesh Chahare is a postdoctoral fellow in the Stuart group at EMBL Barcelona, asking how mechanics guides stem cells as they self-organize into a neural tube. He trained as a mechanical engineer in material science, and works at the intersection of tissue mechanics and developmental biology.
+lang: en
+locale: en-US
+# Default image for link previews (Open Graph / Twitter cards); a page can override with `image:`
+og_image: /assets/img/meinlab2024.JPG
+og_image_alt: Nimesh Chahare at the lab bench
+
+# RSS feeds
+rss_icon: true
+feed:
+  posts_limit: 20
+
+
+github_username: nchahare # your GitHub user name
+twitter_username: onenimesa # your Twitter handle
+linkedin_username: nchahare # your LinkedIn user name
+scholar_userid: g0yOthAAAAAJ&hl=en&oi=ao #chaharenimesh@gmail.com # your Google Scholar ID
+
+# collections for news and recipes
+collections:
+  news:
+    output: true
+  recipes:
+    output: true
+
+
+# Enable redirects
+enable_frontmatter_redirects: true    
+
+# Exclude from processing.
+# The following items will not be processed, by default.
+# Any item listed under the `exclude:` key here will be automatically added to
+# the internal "default list".
+#
+# Excluded items can be processed by explicitly listing the directories or
+# their entries' file path in the `include:` list.
+#
+# exclude:
+#   - .sass-cache/
+#   - .jekyll-cache/
+#   - gemfiles/
+#   - Gemfile
+#   - Gemfile.lock
+#   - node_modules/
+#   - vendor/bundle/
+#   - vendor/cache/
+#   - vendor/gems/
+#   - vendor/ruby/

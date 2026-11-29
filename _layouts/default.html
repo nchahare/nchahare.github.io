@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% if page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+
+    {% comment -%}
+      Description and link-preview tags. Fallback order: the page's own
+      description, its seo_description, a post's excerpt, then the site
+      description. The preview image is the page's `image:` if set,
+      otherwise site.og_image.
+    {%- endcomment -%}
+    {%- assign meta_title = page.seo_title | default: page.title | default: site.title -%}
+    {%- assign meta_desc = page.description | default: page.seo_description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 200 -%}
+    {%- assign meta_image = page.image | default: site.og_image | absolute_url -%}
+    <meta name="description" content="{{ meta_desc | escape }}" />
+    <meta name="author" content="{{ site.author }}" />
+
+    <meta property="og:site_name" content="{{ site.title }}" />
+    <meta property="og:title" content="{{ meta_title | escape }}" />
+    <meta property="og:description" content="{{ meta_desc | escape }}" />
+    <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}" />
+    <meta property="og:image" content="{{ meta_image }}" />
+    <meta property="og:image:alt" content="{{ site.og_image_alt | escape }}" />
+    <meta property="og:locale" content="{{ site.locale | replace: '-', '_' }}" />
+    {%- if page.collection == "posts" %}
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
+    {%- else %}
+    <meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}" />
+    {%- endif %}
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@{{ site.twitter_username }}" />
+    <meta name="twitter:title" content="{{ meta_title | escape }}" />
+    <meta name="twitter:description" content="{{ meta_desc | escape }}" />
+    <meta name="twitter:image" content="{{ meta_image }}" />
+    <link rel="stylesheet" href="{{ '/assets/css/simple.css' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}">
+
+    <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ "/sitemap.xml" | prepend: site.baseurl | prepend: site.url }}" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favico/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favico/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favico/favicon-16x16.png">
+    <link rel="manifest" href="/assets/favico/site.webmanifest">
+
+    {%- if page.mathjax %}
+    {%- comment -%}
+      Equations for pages with `mathjax: true`. Kramdown writes $$...$$ as \[...\];
+      single $...$ is also accepted inline.
+    {%- endcomment %}
+    <script>
+      window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+    {%- endif %}
+
+  </head>
+  <body>
+
+    <header>
+      {% include navigation.html %}
+      <h1>{{ page.title }}</h1>
+      <p>{{ page.description }}</p>
+    </header>
+
+    <main>
+
+      {{ content }}
+
+    </main>
+
+    <footer>
+      <p>Made with ❤️ by <a href="\about"> Nimesh Chahare </a> <br> Last-updated: September, 2026  </p>
+      <img src="/assets/img/chick.png" title="Nimesh doesn't respect/trust authority. Question everything!">
+      <img src="/assets/img/nowar.jpg" title="Nimesh opposes war & prefers his taxes fund social welfare over military">
+      <img src="/assets/img/labor.png" title="Nimesh supports Labor rights. Join the Union! If you don't have one, UNIONIZE!">
+      <img src="/assets/img/jaibhim.png" title="Nimesh says Jai Bhim! Annihilate caste!">
+      <img src="/assets/img/nocookie.gif" title="Nimesh doesn't like cookies">
+    </footer>
+
+    <script>
+      // Addresses are written as "name [at] domain" in the markup so that
+      // regex-based harvesters get nothing useful. Anyone with JS gets a real
+      // mailto: link; without JS the [at] form is still readable and copyable.
+      Array.prototype.forEach.call(document.querySelectorAll('.email'), function (el) {
+        var address = el.textContent.trim().replace(' [at] ', '@');
+        var link = document.createElement('a');
+        link.href = 'mailto:' + address;
+        link.textContent = address;
+        el.parentNode.replaceChild(link, el);
+      });
+    </script>
+
+  </body>
+</html>
