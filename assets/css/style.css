@@ -91,3 +91,8 @@ nav a.current {
 .img-gallery:hover {
   transform: scale(1.05);
 }
+
+/* Keep dates like 2026-05-20 on one line in the journal, news and home tables */
+.date-column {
+  white-space: nowrap;
+}

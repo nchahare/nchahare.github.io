@@ -77,8 +77,14 @@
     </main>
 
     <footer>
-      <p>Made with ❤️ by <a href="\about"> Nimesh Chahare </a> <br> Last-updated: September, 2026  </p>
-      <img src="/assets/img/chick.png" title="Nimesh doesn't respect/trust authority. Question everything!">
+      {%- comment -%} Last-updated = the newest news item or post, whichever is later {%- endcomment -%}
+      {%- assign latest_news = site.news | sort: 'date' | last -%}
+      {%- assign last_updated = site.posts.first.date -%}
+      {%- assign news_key = latest_news.date | date: "%Y%m%d" -%}
+      {%- assign post_key = last_updated | date: "%Y%m%d" -%}
+      {%- if news_key > post_key -%}{%- assign last_updated = latest_news.date -%}{%- endif -%}
+      <p>Made with ❤️ by <a href="\about"> Nimesh Chahare </a> <br> Last-updated: {{ last_updated | date: "%B, %Y" }}  </p>
+      <img src="/assets/img/chick.png" title="Nimesh takes nobody's word for it. Question everything!">
       <img src="/assets/img/nowar.jpg" title="Nimesh opposes war & prefers his taxes fund social welfare over military">
       <img src="/assets/img/labor.png" title="Nimesh supports Labor rights. Join the Union! If you don't have one, UNIONIZE!">
       <img src="/assets/img/jaibhim.png" title="Nimesh says Jai Bhim! Annihilate caste!">
