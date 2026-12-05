@@ -1,7 +1,7 @@
 ---
 layout: default
 title: media
-description: The closest thing to my Instagram you'll ever encounter
+description: Representative images from my life
 permalink: /media/
 images:
   - /assets/img/meinlab2024.JPG

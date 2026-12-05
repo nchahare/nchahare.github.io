@@ -6,7 +6,7 @@ permalink: /journal/
 ---
 
 ```
-The newer content is withheld. 
+The premium content is withheld. 
 Send me cash for them.
 ```
 

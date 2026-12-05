@@ -14,7 +14,7 @@ Hello! I'm <a href="{{'/about' | prepend: site.baseurl }}"> Nimesh Chahare</a><b
 
 
 
-I'm a scientist, engineer, amateur artist, and much more. Check my [art](/art)/[CV](/cv).
+I'm a scientist, engineer, and artist. Check my [art](/art)/[CV](/cv).
 
 I trained as a mechanical engineer, in material science. Living tissue turned out to be the material I found most interesting. Cells generate their own forces, feel the forces around them, and change what they do in response. I want to know how much of biology is decided that way.
 

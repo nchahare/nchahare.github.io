@@ -1,13 +1,10 @@
 ---
-title: Computational tool for analysing nuclear to cytoplasmic transport
+title: Getting into photobleaching
 author: Nimesh Chahare
-excerpt: Description of my collaboration with Ion Andreu
 date: 2021-09-10
 tags: memories
 layout: post
 ---
-**Incomplete**
-
 One day my friend Ion Andreu asked me to collaborate on a new project involving FLIP. I immediately said yes. To be honest, that time was not the best time for me with my main project. I was glad to help. At the time, Ion was working with Ignasi Granero-Moya at Prof. Pere Roca-Cusachs' lab.
 
 Their lab also does mechanobiology but at much more molecular scale than I work in. As we know, cells sense their environment to perform physiological functions. Ion was working on understanding how the sensing happens. Mechanical force is one of the most important elements that make up the cell environment. So Ignasi and Ion were focusing their efforts on exploring the process of cell sensing the external forces.
@@ -21,11 +18,11 @@ They already had seen that the forces lead nuclear translocation of proteins, wh
 
 Ion and Ignasi thought that this transport has to be mechanosensitive, independently of any specific signaling pathway. This would enable a general mechanism by which nuclear force could control the nuclear localization of proteins, and thereby transcription.
 
-This is all cool, but where do I come in? Ignasi and Ion decided to look at transport of artificial molecules. They decided to look methods to quantify the transport. Bleaching techniques are an amazing way to quantify movement of molecules. Photobleaching burns the fluorescence of molecule at one particular location. If right after the bleaching, there are other molecules are moving in that location the fluorescence will be recovered. If it doesn't recover totally, it means that the molecules are bound and not mobile. This technique is called fluorescence recovery after photobleaching (FRAP). This is more standard technique, information you get is how fast the molecules diffuse and how much is the mobile fraction. For me the computation was simple. One script could do all the job: from analysing the images from microscope to the mobile fraction.
+This is all cool, but where do I come in? Ignasi and Ion decided to look at transport of artificial molecules. They decided to look methods to quantify the transport. Bleaching techniques are an amazing way to quantify movement of molecules. [Photobleaching](https://en.wikipedia.org/wiki/Photobleaching) burns the fluorescence of molecule at one particular location. If right after the bleaching, there are other molecules are moving in that location the fluorescence will be recovered. If it doesn't recover totally, it means that the molecules are bound and not mobile. This technique is called [fluorescence recovery after photobleaching](https://en.wikipedia.org/wiki/Fluorescence_recovery_after_photobleaching) (FRAP). This is more standard technique, information you get is how fast the molecules diffuse and how much is the mobile fraction. For me the computation was simple. One script could do all the job: from analysing the images from microscope to the mobile fraction.
 
 Using my code, they were able to show that the artificial constructs are totally mobile and do not bind to anything the cells.
 
-My proper work came for working with fluorescence loss in photobleaching (FLIP). Here, on contrary to FRAP, you continue to bleach all the time in a small location. If there are mobile molecules, they will get bleached when they come to that location. And the whole cell will be bleached. If all the molecules are immobile then only the bleaching part gets bleached. This method is little complicated to analyse. There is no one single method which people use. There are people who do intense computational models to get the results. There are people who do not so much, which honestly feels wrong.
+My proper work came for working with [fluorescence loss in photobleaching](https://en.wikipedia.org/wiki/Fluorescence_loss_in_photobleaching) (FLIP). Here, on contrary to FRAP, you continue to bleach all the time in a small location. If there are mobile molecules, they will get bleached when they come to that location. And the whole cell will be bleached. If all the molecules are immobile then only the bleaching part gets bleached. This method is little complicated to analyse. There is no one single method which people use. There are people who do intense computational models to get the results. There are people who do not so much, which honestly feels wrong.
 
 This is where my work started. Luckily I could refer to this paper:
 
