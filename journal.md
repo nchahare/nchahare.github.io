@@ -5,10 +5,8 @@ description: World's leading non-peer reviewed journal about Nimesh
 permalink: /journal/
 ---
 
-```
-The premium content is withheld. 
-Send me cash for them.
-```
+<pre style="white-space: pre-wrap;">The premium content is withheld.
+Send me cash for them.</pre>
 
 <table>
   {%- assign sorted_posts = site.posts | sort: 'date' | reverse -%}
