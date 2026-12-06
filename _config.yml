@@ -51,12 +51,15 @@ twitter_username: onenimesa # your Twitter handle
 linkedin_username: nchahare # your LinkedIn user name
 scholar_userid: g0yOthAAAAAJ&hl=en&oi=ao #chaharenimesh@gmail.com # your Google Scholar ID
 
-# collections for news and recipes
+# collections for news, recipes and writings
 collections:
   news:
     output: true
   recipes:
     output: true
+  writings:
+    output: true
+    permalink: /:name/
 
 
 # Enable redirects

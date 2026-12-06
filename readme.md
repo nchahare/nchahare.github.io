@@ -12,7 +12,7 @@
 - pdf go to `assets\pdf`
 - recipes go to `_recipes`
 - blogs go to `_posts`
-- projects go to `_projects`
+- long-form pages (like the Marathi thesis) go to `_writings`; they get no menu tab
 - news go to `_news`
 
 - whenever update the webpage, add the date in the `_layouts/default.html`
@@ -24,16 +24,6 @@
 - css changes should be minimal
 
 - avoid javascript, we have one for zooming, but delete it
-
-- to add entries to projects use following template
-```
-<table>
-  <tr>
-    <td></td>
-    <td markdown="span"></td>
-  </tr>
-</table>  
-```
 
 ## need to do
 

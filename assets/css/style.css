@@ -173,3 +173,8 @@ main a {
   background-color: color-mix(in srgb, var(--accent) 35%, transparent);
   color: var(--text);
 }
+
+/* Devanagari has no true italic; avoid the browser's fake slant in quotes */
+[lang="mr"] blockquote {
+  font-style: normal;
+}
