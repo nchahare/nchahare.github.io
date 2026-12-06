@@ -7,9 +7,9 @@
     --bg: #0f0f0f;
     --accent-bg: #0f0f0f;
     --text: #e4e4e4;
-    --accent: #ffb454;
-    --accent-hover: #ffd8a8;
-    --code: #d99a6c;
+    --accent: #7FD1A3;
+    --accent-hover: #B5E6CA;
+    --code: #7FD1A3;
     --disabled: #1c1c1c;
   }
 }
@@ -95,4 +95,81 @@ nav a.current {
 /* Keep dates like 2026-05-20 on one line in the journal, news and home tables */
 .date-column {
   white-space: nowrap;
+}
+
+/* CV page: tighter spacing between entries within a section */
+main.cv p {
+  margin: 0.5em 0;
+}
+
+main.cv h2 {
+  margin-bottom: 0.4em;
+}
+
+main.cv h3 {
+  font-size: 1.15em;
+  line-height: 1.35;
+  margin: 1.6em 0 0.3em;
+}
+
+main.cv h2 + h3 {
+  margin-top: 0.6em;
+}
+
+main.cv ul {
+  margin: 0.5em 0;
+}
+
+/* CV page: compact Key Proficiencies (only the h3s between it and Languages) */
+main.cv #key-proficiencies ~ h3:not(#languages ~ h3) {
+  margin: 0.9em 0 0.1em;
+}
+
+main.cv #key-proficiencies ~ h3:not(#languages ~ h3) + p {
+  margin-top: 0;
+}
+
+/* Small, muted icons in place of "(archived)", "link" and "(video)" links.
+   The link text stays in the markup for screen readers; the title shows on hover.
+   Icon shapes: "archive", "external-link" and "play-circle" from Feather Icons
+   (https://feathericons.com), MIT License, Copyright (c) 2013-2017 Cole Bemis. */
+a.archived,
+a.weblink,
+a.video {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-left: 0.15rem;
+  vertical-align: middle;
+  position: relative;
+  top: -0.1rem;
+  font-size: 0;
+  text-decoration: none;
+  background-color: var(--text-light);
+  opacity: 0.7;
+  -webkit-mask: var(--icon) no-repeat center / contain;
+          mask: var(--icon) no-repeat center / contain;
+}
+
+a.archived { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='21 8 21 21 3 21 3 8'/%3E%3Crect x='1' y='3' width='22' height='5'/%3E%3Cline x1='10' y1='12' x2='14' y2='12'/%3E%3C/svg%3E"); }
+a.weblink  { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/%3E%3Cpolyline points='15 3 21 3 21 9'/%3E%3Cline x1='10' y1='14' x2='21' y2='3'/%3E%3C/svg%3E"); }
+a.video    { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpolygon points='10 8 16 12 10 16 10 8'/%3E%3C/svg%3E"); }
+
+a.archived:hover,
+a.weblink:hover,
+a.video:hover {
+  background-color: var(--accent);
+  opacity: 1;
+}
+
+/* Readability: keep link underlines thin and clear of the letters,
+   and make selected text a soft tint of the accent with normal text colour. */
+main a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--text);
 }

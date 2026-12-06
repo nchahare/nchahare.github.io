@@ -14,17 +14,17 @@ Hello! I'm <a href="{{'/about' | prepend: site.baseurl }}"> Nimesh Chahare</a><b
 
 
 
-I'm a scientist, engineer, and artist. Check my [art](/art)/[CV](/cv).
+I'm a scientist, engineer, and artist. See my [art](/art) and [CV](/cv).
 
-I trained as a mechanical engineer, in material science. Living tissue turned out to be the material I found most interesting. Cells generate their own forces, feel the forces around them, and change what they do in response. I want to know how much of biology is decided that way.
+I trained as a mechanical engineer. Living tissue turned out to be the material I found most interesting. Cells generate their own forces, feel the forces around them, and change what they do in response. I want to know how much of biology is decided that way.
 
-My PhD at [IBEC Barcelona](https://ibecbarcelona.eu/integrative) was on the [mechanics of epithelial tissues](https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract) and [novel ways to engineer them](https://upcommons.upc.edu/handle/2117/401551).
+During my PhD at [IBEC Barcelona](https://ibecbarcelona.eu/integrative), I built microfluidic devices to control the pressure inside epithelial tissues, and found that they fold into [wrinkles across many scales](https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract), and that these wrinkles can become tubes.
 
-Then I moved to NYC, to [Columbia](https://nerurkar.bme.columbia.edu/), and spent two years looking at the same epithelial mechanics inside developing chick embryos, where the early brain [expands as an active shell](https://doi.org/10.1016/j.bpr.2026.100280).
+At [Columbia](https://nerurkar.bme.columbia.edu/) in New York, I turned to a "real" tube: the neural tube of the chick embryo, the structure that becomes the brain. I found that it [expands as an active shell](https://doi.org/10.1016/j.bpr.2026.100280), and that its growth pattern is set by biology, not just mechanics.
 
-Now I'm in the [Stuart group](https://www.embl.org/groups/stuart/) at EMBL Barcelona, asking how mechanics guides stem cells as they self-organize into a neural tube — the precursor of the brain.
+Now, at [EMBL Barcelona](https://www.embl.org/groups/stuart/), I'm asking what sets up that pattern and the physics behind it, this time working directly with stem cells as they assemble into neural tube organoids.
 
-On side, I'm the convenor of the [International Epithelial Mechanics Fan Club](https://epithelialmechanics.github.io/). It's a small community I started for those who share my interest. [Join us!](https://epithelialmechanics.github.io/contact)
+On the side, I'm the convenor of the [International Epithelial Mechanics Fan Club](https://epithelialmechanics.github.io/). It's a small community I started for those who share my interest. [Join us!](https://epithelialmechanics.github.io/contact)
 
 Welcome to my corner of the internet!<br> I like learning new things, hanging out with people, reading books, cooking [curries](/cookbook), making origami, and walking around the city.<br>
 I share some of these on [my blog](/journal).<br>
