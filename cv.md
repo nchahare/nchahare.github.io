@@ -64,9 +64,9 @@ class: cv
 
 ### Articles
 
-**Chahare, N.**, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., ... & Arroyo, M. (2026). [Multiscale wrinkling dynamics in epithelial shells.](https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract) Nature, in press. Preprint on bioRxiv, 2025-06.
+**Chahare, N.**, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., ... & Arroyo, M. (2026). [Multiscale wrinkling and folding dynamics in epithelial shells.](https://doi.org/10.1038/s41586-026-11377-8) Nature.
 
-**Chahare, N.**, & Nerurkar, N. L. (2026). Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool. STAR Protocols. Under review. [Code and data](https://doi.org/10.5281/zenodo.23803314)
+**Chahare, N.**, & Nerurkar, N. L. (2026). Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool. STAR Protocols, in press. [Code and data](https://doi.org/10.5281/zenodo.23803314)
 
 **Chahare, N.**, Imamura, C., & Nerurkar, N.L. (2026). [Morphometric analysis reveals that the chick cranial neural tube expands as an active shell.](https://doi.org/10.1016/j.bpr.2026.100280) Biophysical Reports, 100280.
 
@@ -124,7 +124,7 @@ Adviser: **Prof. Xavier Trepat** and **Prof. Marino Arroyo**, July 2017–April 
 - Implemented an innovative approach to pattern epithelial folds through controlled buckling. 
 - Acquired expertise in cell culture, protein micropatterning, microfluidic device design and fabrication, advanced microscopy, image processing, and cell segmentation.
 
-*Published in [Nature Physics 2026](https://doi.org/10.1038/s41567-026-03371-8) and [PRX Life 2026](https://doi.org/10.1103/4mx5-t5hx); a third paper is in press at Nature ([preprint](https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract)).*
+*Published in [Nature 2026](https://doi.org/10.1038/s41586-026-11377-8), [Nature Physics 2026](https://doi.org/10.1038/s41567-026-03371-8) and [PRX Life 2026](https://doi.org/10.1103/4mx5-t5hx).*
 
 
 **Computational tool for analyzing nuclear to cytoplasmic transport**

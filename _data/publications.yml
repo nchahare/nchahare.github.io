@@ -8,16 +8,16 @@
 - type: article
   year: 2026
   authors: "<strong>Chahare, N.</strong>, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., &hellip; & Arroyo, M."
-  title: "Multiscale wrinkling dynamics in epithelial shells"
+  title: "Multiscale wrinkling and folding dynamics in epithelial shells"
   post: 2026-10-30-epithelial-wrinkling
-  venue: "Nature (in press); preprint on bioRxiv, 2025-06"
-  link: https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract
+  venue: "Nature"
+  link: https://doi.org/10.1038/s41586-026-11377-8
 
 - type: article
   year: 2026
   authors: "<strong>Chahare, N.</strong> & Nerurkar, N. L."
   title: "Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool"
-  venue: "STAR Protocols (under review)"
+  venue: "STAR Protocols (in press)"
   code: https://doi.org/10.5281/zenodo.23803314
 
 - type: article

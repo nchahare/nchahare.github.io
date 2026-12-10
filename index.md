@@ -16,9 +16,9 @@ Hello! I'm <a href="{{'/about' | prepend: site.baseurl }}"> Nimesh Chahare</a><b
 
 I'm a scientist, engineer, and artist. See my [art](/art) and [CV](/cv).
 
-I trained as a mechanical engineer. Living tissue turned out to be the material I found most interesting. Cells generate their own forces, feel the forces around them, and change what they do in response. I want to know how much of biology is decided that way.
+I trained as a mechanical engineer, studying how materials stretch, bend and break. Of all of them, living tissue turned out to be the most interesting. Cells generate their own forces, feel the forces around them, and change what they do in response. I want to know how much of biology is decided that way.
 
-During my PhD at [IBEC Barcelona](https://ibecbarcelona.eu/integrative), I built microfluidic devices to control the pressure inside epithelial tissues, and found that they fold into [wrinkles across many scales](https://www.biorxiv.org/content/10.1101/2025.06.30.662426.abstract), and that these wrinkles can become tubes.
+During my PhD at [IBEC Barcelona](https://ibecbarcelona.eu/integrative), I built microfluidic devices to control the pressure inside epithelial tissues, and found that they fold into [wrinkles across many scales](https://doi.org/10.1038/s41586-026-11377-8), and that these wrinkles can become tubes.
 
 At [Columbia](https://nerurkar.bme.columbia.edu/) in New York, I turned to a "real" tube: the neural tube of the chick embryo, the structure that becomes the brain. I found that it [expands as an active shell](https://doi.org/10.1016/j.bpr.2026.100280), and that its growth pattern is set by biology, not just mechanics.
 
