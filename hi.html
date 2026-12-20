@@ -1,0 +1,190 @@
+---
+layout: null
+permalink: /hi/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nimesh Chahare</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital@0;1&family=Lato&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <style>
+    /* The page is drawn on a 704 x 1370 canvas, like the original mmm.page card.
+       Every position and size below is in canvas pixels, scaled by --u to the screen width. */
+    html, body {
+      margin: 0;
+      background: #b8c7c4;
+    }
+
+    .frame {
+      container-type: inline-size;
+      max-width: 704px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .canvas {
+      --u: calc(100cqw / 704);
+      position: relative;
+      height: calc(1370 * var(--u));
+    }
+
+    .el {
+      position: absolute;
+      left: calc(var(--x) * var(--u));
+      top: calc(var(--y) * var(--u));
+      width: calc(var(--w) * var(--u));
+      height: calc(var(--h) * var(--u));
+      z-index: var(--z);
+      transform: rotate(var(--r, 0deg));
+      margin: 0;
+    }
+
+    img.el {
+      object-fit: contain;
+    }
+
+    .flip {
+      transform: scaleX(-1);
+    }
+
+    .shape {
+      display: block;
+    }
+
+    .title,
+    .subtitle {
+      font-family: "Balsamiq Sans", sans-serif;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .title {
+      font-size: calc(47 * var(--u));
+    }
+
+    .subtitle {
+      font-size: calc(38.4 * var(--u));
+    }
+
+    .mono {
+      box-sizing: border-box;
+      padding: calc(12 * var(--u));
+      font-family: "Roboto Mono", monospace;
+      font-size: calc(20 * var(--u));
+      line-height: 1.4;
+    }
+
+    .mono p {
+      margin: 0;
+    }
+
+    .lato {
+      box-sizing: border-box;
+      padding: calc(12 * var(--u));
+      font-family: "Lato", sans-serif;
+      font-size: calc(32 * var(--u));
+      line-height: 1.4;
+      color: #382222;
+    }
+
+    .lato p {
+      margin: 0;
+    }
+
+    .right {
+      text-align: right;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding: 0 calc(24 * var(--u));
+      border-radius: calc(7 * var(--u));
+      font-family: "Lato", sans-serif;
+      font-size: calc(28.2 * var(--u));
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .button svg {
+      position: absolute;
+      left: calc(24 * var(--u));
+      width: calc(28 * var(--u));
+      height: calc(28 * var(--u));
+      fill: #fff;
+    }
+
+    .email   { background: rgba(239, 126, 61, 0.53); }
+    .bluesky { background: #1185fe; }
+    .web     { background: #d2515e; }
+  </style>
+</head>
+<body>
+<div class="frame">
+<div class="canvas">
+
+  <!-- shapes -->
+  <svg class="el shape" style="--x:428;--y:11;--w:225;--h:225;--z:49940" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#ee7f4b"/></svg>
+  <svg class="el shape" style="--x:64.5;--y:173.5;--w:126;--h:126;--z:49930;--r:-4.3deg" viewBox="0 0 512 512" preserveAspectRatio="none" aria-hidden="true"><rect width="512" height="512" fill="#ee7f4b"/></svg>
+  <svg class="el shape" style="--x:-6;--y:554;--w:177;--h:177;--z:49920;--r:-9.9deg" viewBox="0 0 512 512" preserveAspectRatio="none" aria-hidden="true"><polygon points="256 0, 512 512, 0 512" fill="#bb76cf"/></svg>
+
+  <svg class="el shape" style="--x:530;--y:165;--w:140;--h:140;--z:49994" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#2e3b40"/></svg>
+
+  <!-- text -->
+  <p class="el title" style="--x:106;--y:93;--w:476;--h:59;--z:49985">Nimesh Chahare, PhD</p>
+  <div class="el subtitle" style="--x:115;--y:153;--w:474;--h:96;--z:49950">Scientist<br>At <i>EMBL Barcelona</i></div>
+  <div class="el mono" style="--x:200;--y:254;--w:377;--h:80;--z:49955"><p>I am a mechanical engineer, who works with cells and tissues!</p></div>
+  <div class="el mono" style="--x:95;--y:361;--w:377;--h:80;--z:49965"><p>I build experimental setups and do tons of microscopy!</p></div>
+  <div class="el mono" style="--x:177;--y:460;--w:377;--h:80;--z:49975"><p>Most importantly,</p><p>I am curious about stuff.</p></div>
+  <div class="el lato" style="--x:55;--y:888;--w:187;--h:114;--z:50030"><p>Sometimes</p></div>
+  <div class="el lato right" style="--x:108;--y:1073;--w:540;--h:158;--z:50020"><p>It is sadly true,</p><p>still I always reply!</p></div>
+
+  <!-- buttons -->
+  <a class="el button email" style="--x:78;--y:564;--w:549;--h:83;--z:50035" id="email-button" href="/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.2L3.2 6.5v1.9L12 14l8.8-5.6V6.5z"/></svg>
+    Send me a quick email
+  </a>
+  <a class="el button bluesky" style="--x:79;--y:663;--w:549;--h:83;--z:49925" href="https://bsky.app/profile/onenimesa.bsky.social">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg>
+    <span style="padding-left: calc(110 * var(--u))">me on bluesky</span>
+  </a>
+  <a class="el button web" style="--x:78;--y:770;--w:549;--h:83;--z:49980" href="/">For more go to my webpage</a>
+
+  <!-- stickers (animated GIFs linked from GIPHY, as on the original page) -->
+  <img class="el" style="--x:536;--y:171;--w:128;--h:128;--z:49995" src="https://media.giphy.com/media/MB75OzWrpUMOWfBHg0/giphy.gif" alt="">
+  <img class="el" style="--x:568;--y:11;--w:84;--h:114;--z:49970" src="https://media1.giphy.com/media/1B1au2ftl3KJQrSyZR/giphy.gif" alt="">
+  <img class="el" style="--x:484;--y:99;--w:99;--h:99;--z:49990" src="https://media2.giphy.com/media/vRnmJyY7ZyhRnMS9cv/giphy.gif" alt="">
+  <img class="el" style="--x:41;--y:193;--w:166;--h:166;--z:49935" src="https://media3.giphy.com/media/J3RIke6R2VvmvByOFa/giphy.gif" alt="">
+  <div class="el" style="--x:572;--y:292;--w:127;--h:150;--z:49915"><img class="flip" style="width:100%;height:100%;object-fit:contain" src="https://media0.giphy.com/media/OsEUELlzF4lGuchFJQ/giphy.gif" alt=""></div>
+  <img class="el" style="--x:424;--y:346;--w:153;--h:153;--z:49960" src="https://media2.giphy.com/media/7PwOWmtk1UYjPJeoAY/giphy.gif" alt="">
+  <img class="el" style="--x:522;--y:380;--w:130;--h:150;--z:50080" src="https://media0.giphy.com/media/dX9i5mo8LG6XkQX523/giphy.gif" alt="">
+  <img class="el" style="--x:43;--y:424;--w:162;--h:162;--z:50040" src="https://media1.giphy.com/media/LvWmYeN48HkHUMfPkH/giphy.gif" alt="">
+  <img class="el" style="--x:554;--y:527;--w:93;--h:93;--z:50045" src="https://media1.giphy.com/media/k7Yv2QsOGYTsI0CIDt/giphy.gif" alt="">
+  <img class="el" style="--x:492;--y:615;--w:150;--h:150;--z:50050" src="https://media1.giphy.com/media/yN4psF1lMgoaePuOyF/giphy.gif" alt="">
+  <a class="el" style="--x:158;--y:633;--w:150;--h:150;--z:50010" href="https://bsky.app/profile/onenimesa.bsky.social"><img style="width:100%;height:100%;object-fit:contain" src="https://media3.giphy.com/media/ytVgZ6Ea4y5aiEG8IY/giphy.gif" alt="Follow"></a>
+  <img class="el" style="--x:20;--y:745;--w:150;--h:150;--z:50075" src="https://media3.giphy.com/media/xHp0xMUDzaWXtfwUpm/giphy.gif" alt="">
+  <img class="el" style="--x:502;--y:810;--w:150;--h:150;--z:50055" src="https://media4.giphy.com/media/xkG24A6UbRzAMLdWNK/giphy.gif" alt="">
+  <img class="el" style="--x:266;--y:856;--w:150;--h:150;--z:50060" src="https://media4.giphy.com/media/2tUccXYlYbIwwCJQfH/giphy.gif" alt="">
+  <img class="el" style="--x:404;--y:935;--w:150;--h:150;--z:50065" src="https://media4.giphy.com/media/cVNuklaMeoxEn4CTtl/giphy.gif" alt="">
+  <img class="el" style="--x:67;--y:942;--w:174;--h:174;--z:50015" src="https://media4.giphy.com/media/6KEKe2MT5UaoSP5sll/giphy.gif" alt="">
+  <img class="el" style="--x:231;--y:1063;--w:150;--h:150;--z:50070" src="https://media0.giphy.com/media/vG0njUkT4rjYw3kjQ1/giphy.gif" alt="">
+  <img class="el" style="--x:421;--y:1161;--w:231;--h:195;--z:50025" src="https://media2.giphy.com/media/NeS6EnbODxVywoMmJJ/giphy.gif" alt="">
+  <img class="el" style="--x:92;--y:1214;--w:144;--h:109;--z:50000;--r:-34deg" src="https://media1.giphy.com/media/FWyLGar0fQADQeKWYc/giphy.gif" alt="">
+
+</div>
+</div>
+<script>
+  // Build the address here so it is not sitting in the page for spam bots, like on the rest of the site.
+  document.getElementById('email-button').href =
+    'mailto:' + ['nimesh', 'embl.es'].join('@') + '?subject=Hello!&body=we%20just%20met.%20lets%20stay%20in%20touch';
+</script>
+</body>
+</html>
