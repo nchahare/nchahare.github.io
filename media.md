@@ -35,7 +35,7 @@ images:
   - src: /assets/img/image1117_dresden.jpg
     caption: DPG, Dresden
   - src: /assets/img/misti.jpg
-    caption: Device
+    caption: Microfluidics
   - src: /assets/img/firenze.jpg
     caption: Florence
   - src: /assets/img/v1h64o.jpg
