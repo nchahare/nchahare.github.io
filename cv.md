@@ -64,9 +64,9 @@ class: cv
 
 ### Articles
 
-**Chahare, N.**, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., ... & Arroyo, M. (2026). [Multiscale wrinkling and folding dynamics in epithelial shells.](https://doi.org/10.1038/s41586-026-11377-8) Nature.
+**Chahare, N.**, & Nerurkar, N. L. (2027). [Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool.](https://doi.org/10.1016/j.xpro.2026.105074) STAR Protocols, 8(1), 105074. [Code and data](https://zenodo.org/records/24899032)
 
-**Chahare, N.**, & Nerurkar, N. L. (2026). [Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool.](https://doi.org/10.1016/j.xpro.2026.105074) STAR Protocols, in press. [Code and data](https://zenodo.org/records/24899032)
+**Chahare, N.**, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., ... & Arroyo, M. (2026). [Multiscale wrinkling and folding dynamics in epithelial shells.](https://doi.org/10.1038/s41586-026-11377-8) Nature.
 
 **Chahare, N.**, Imamura, C., & Nerurkar, N.L. (2026). [Morphometric analysis reveals that the chick cranial neural tube expands as an active shell.](https://doi.org/10.1016/j.bpr.2026.100280) Biophysical Reports, 100280.
 

@@ -6,20 +6,20 @@
 #       Renders a "blog" link; the link follows the post even if its date or URL changes.
 
 - type: article
+  year: 2027
+  authors: "<strong>Chahare, N.</strong> & Nerurkar, N. L."
+  title: "Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool"
+  venue: "STAR Protocols, 8(1), 105074"
+  link: https://doi.org/10.1016/j.xpro.2026.105074
+  code: https://zenodo.org/records/24899032
+
+- type: article
   year: 2026
   authors: "<strong>Chahare, N.</strong>, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., &hellip; & Arroyo, M."
   title: "Multiscale wrinkling and folding dynamics in epithelial shells"
   post: 2026-10-30-epithelial-wrinkling
   venue: "Nature"
   link: https://doi.org/10.1038/s41586-026-11377-8
-
-- type: article
-  year: 2026
-  authors: "<strong>Chahare, N.</strong> & Nerurkar, N. L."
-  title: "Protocol for standardized 3D-to-2D cartography of the chick neural tube using spatchcocking, an open-source Python tool"
-  venue: "STAR Protocols (in press)"
-  link: https://doi.org/10.1016/j.xpro.2026.105074
-  code: https://zenodo.org/records/24899032
 
 - type: article
   year: 2026
