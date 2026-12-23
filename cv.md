@@ -6,10 +6,10 @@ class: cv
 ---
 ## Research Interests
 
-- Epithelial Mechanics.
-- Stem cell self-organization and neural tube organoids.
-- Neurodevelopmental Biology.
-- Mechanobiology.
+- Epithelial Mechanics
+- Morphogenesis
+- Microfluidics
+- Quantitative Imaging
 
 
 ## Contact
@@ -18,25 +18,110 @@ class: cv
  [LinkedIn](https://www.linkedin.com/in/nchahare/) / [Orcid](https://orcid.org/0000-0003-3210-6777) / [Google scholar](https://scholar.google.com/citations?user=g0yOthAAAAAJ&hl=en&oi=ao) / [GitHub](https://github.com/nchahare) / [Twitter](https://twitter.com/onenimesa/) / [Bluesky](https://bsky.app/profile/onenimesa.bsky.social)
 
 
-## Appointments
+## Experience
 
 **Postdoctoral Fellow**, Tissue Biology and Disease Modelling\
-[EMBL Barcelona](https://www.embl.org/groups/stuart/), Spain, July 2026–Present
+[EMBL Barcelona](https://www.embl.org/groups/stuart/), Spain, July 2026–Present\
+Adviser: Dr. Hannah T. Stuart
+
+<details class="expandable" open markdown="1">
+<summary>Project: Self-organization of stem cells into neural tube organoids</summary>
+<div class="expandable-body" markdown="1">
+
+- Bringing microengineering and tissue mechanics expertise into a newly established stem cell laboratory, and setting it up from scratch.
+- Training in pluripotent stem cell biology and the self-organization of neural tube organoids.
+
+</div>
+</details>
 
 **Postdoctoral Research Scientist**, Biomedical Engineering\
-[Columbia University](https://nerurkar.bme.columbia.edu/), New York, USA, May 2024–June 2026
+[Columbia University](https://nerurkar.bme.columbia.edu/), New York, USA, May 2024–June 2026\
+Adviser: Prof. Nandan Nerurkar
 
-**Postdoctoral Researcher**\
-[Institute for Bioengineering of Catalonia](https://ibecbarcelona.eu/research-groups/integrative-cell-and-tissue-dynamics/), Barcelona, Spain, July 2023–April 2024
+<details class="expandable" markdown="1">
+<summary>Project: Mechanics of morphogenesis of embryonic brain development</summary>
+<div class="expandable-body" markdown="1">
 
-**Doctoral Researcher**\
-[Institute for Bioengineering of Catalonia](https://ibecbarcelona.eu/research-groups/integrative-cell-and-tissue-dynamics/), Barcelona, Spain, July 2017–July 2023
+- Characterized chick embryonic brain morphology across developmental stages using optical clearing, confocal imaging, and 3D segmentation of the cranial neural tube.
+- Developed `spatchcocking`, a 3D-to-2D morphometric framework to map curvature, tissue thickness, and mitotic activity across the cranial neural tube, revealing that the early embryonic brain expands as an active shell.
+- Investigated the relationship between molecular signaling and physical forces, such as pressure and tension, developing lumen-pressure control in the living embryo to alter morphogen patterning.
+
+*Published in [Biophysical Reports 2026](https://doi.org/10.1016/j.bpr.2026.100280).*
+
+</div>
+</details>
+
+**Postdoctoral Researcher**, July 2023–April 2024, and **Doctoral Researcher**, July 2017–July 2023\
+[Institute for Bioengineering of Catalonia](https://ibecbarcelona.eu/research-groups/integrative-cell-and-tissue-dynamics/), Barcelona, Spain\
+Advisers: Prof. Xavier Trepat and Prof. Marino Arroyo
+
+<details class="expandable" markdown="1">
+<summary>Thesis: Mechanics of epithelial layers subjected to controlled pressure (Grade: cum laude)</summary>
+<div class="expandable-body" markdown="1">
+
+- Developed a microfluidic chip to control epithelial tissue shapes and lumen pressure, enabling investigation of multiscale epithelial mechanics.
+- Implemented an innovative approach to pattern epithelial folds through controlled buckling. 
+- Acquired expertise in cell culture, protein micropatterning, microfluidic device design and fabrication, advanced microscopy, image processing, and cell segmentation.
+
+*[Full thesis](https://upcommons.upc.edu/handle/2117/401551). Published in [Nature 2026](https://doi.org/10.1038/s41586-026-11377-8), [Nature Physics 2026](https://doi.org/10.1038/s41567-026-03371-8) and [PRX Life 2026](https://doi.org/10.1103/4mx5-t5hx).*
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Computational tool for analyzing nuclear to cytoplasmic transport</summary>
+<div class="expandable-body" markdown="1">
+
+- Working in collaboration with **Prof. Pere Roca-Cusachs** and Ion Andreu, developed a MATLAB script to calculate import and export rates of a mechanosensitive protein.
+- Developed a fitting algorithm to elucidate protein mobility with Fluorescence Recovery After Photobleaching (FRAP).
+- Utilized an elegant system of differential equations to analyze data from Fluorescence Loss in Photobleaching (FLIP).
+
+*Published in [Nature Cell Biology 2022](https://www.nature.com/articles/s41556-022-00927-7).*
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Analysis of force loading rates associated with cell mechanosensing</summary>
+<div class="expandable-body" markdown="1">
+
+- Working in collaboration with **Prof. Pere Roca-Cusachs** and Victor Gonzalez-Tarrago, developed a MATLAB script for analyzing atomic force microscopy data from JPK software raw data.
+- Analyzed time-series data from AFM experiments to determine detachment force.
+- Analyzed optical tweezer experiments by fitting curves piecewise linearly to calculate stiffness of the cells.
+
+*Published in [Nature Communications 2021](https://www.nature.com/articles/s41467-021-24383-3).*
+
+</div>
+</details>
 
 **Consultant**, Macrophysiology Lab\
 [Indian Institute of Science](https://iisc.ac.in/), Bengaluru, India, April–May 2017
 
+<details class="expandable" markdown="1">
+<summary>Lizard bite force sensor</summary>
+<div class="expandable-body" markdown="1">
+
+- Fabricated a device with a miniature load cell as a force sensor to measure the bite force of lizards.
+
+</div>
+</details>
+
 **Project Associate**, Biomechanics Lab\
-[Indian Institute of Science](https://sites.google.com/view/gundiah-lab/), Bengaluru, India, July 2016–March 2017
+[Indian Institute of Science](https://sites.google.com/view/gundiah-lab/), Bengaluru, India, July 2016–March 2017\
+Adviser: Prof. Namrata Gundiah
+
+<details class="expandable" markdown="1">
+<summary>Developing constitutive model of Fiber Reinforced Elastomers (FRE)</summary>
+<div class="expandable-body" markdown="1">
+
+- Computed stresses and strains from uniaxial and biaxial stretching experiments of Polydimethylsiloxane Fiber Reinforced Elastomer. 
+- Modeled experimental results using hyperelastic constitutive equation.
+- Performed constrained optimization using custom built MATLAB program for fitting the experimental results.
+
+*Published in [Soft Robotics 2021](https://www.liebertpub.com/doi/10.1089/soro.2019.0191).*
+
+</div>
+</details>
 
 **Intern**, Department of Safety\
 [Tata Motors](https://www.tatamotors.com/), Pune, India, May–June 2012
@@ -48,19 +133,51 @@ class: cv
 [Universitat Politècnica de Catalunya](https://fme.upc.edu/en), Barcelona, Spain 2023
 
 **Master of Engineering** in Mechanical Engineering\
-[Indian Institute of Science](https://mecheng.iisc.ac.in/), Bengaluru, India 2016
+[Indian Institute of Science](https://mecheng.iisc.ac.in/), Bengaluru, India, August 2014–June 2016\
+Adviser: Prof. Namrata Gundiah
+
+<details class="expandable" markdown="1">
+<summary>Thesis: Design and fabrication of miniature shear device for cell mechanics</summary>
+<div class="expandable-body" markdown="1">
+
+- Designed a cost-effective system capable of applying uniform shear on cultured cells along with real-time visualization using fluorescence microscopy.
+- Implemented trajectory generation filter based control system in the shear device electronics using MATLAB and Arduino programming.
+- Calibrated the device using fluorescence microscopy and traction force microscopy to test for uniform shear flow conditions. 
+
+*Indian patent [471468](https://patentscope.wipo.int/search/en/detail.jsf?docId=IN213727573), granted 2023.*
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Finite element analysis of coffee white stem borer (CWSB) mandible</summary>
+<div class="expandable-body" markdown="1">
+
+- Created geometry of insect mandible from tomography data using image processing and CAD modeling.
+- Stress and displacement distribution on mandible during wood boring were computed using commercial FEA package, ABAQUS.
+- Stresses on the mandible were used to examine the morphological adaptations that provide distinct mechanical advantages to the insect for cutting purposes.
+
+*Published in [J. Mech. Behav. Biomed. Mater. 2020](https://doi.org/10.1016/j.jmbbm.2020.104027).*
+
+</div>
+</details>
 
 **Bachelor of Technology** in Mechanical Engineering\
-[Visvesvaraya National Institute of Technology](https://vnit.ac.in/mech/), Nagpur, India, 2014
+[Visvesvaraya National Institute of Technology](https://vnit.ac.in/mech/), Nagpur, India, 2014\
+Adviser: Prof. Pramod Padole, May 2013–April 2014
+
+<details class="expandable" markdown="1">
+<summary>Thesis: Design and Fabrication of a Behda (Terminalia bellirica) Cracking Machine</summary>
+<div class="expandable-body" markdown="1">
+
+- The project involved solving a problem faced by the Indian tribal population dealing with processing of behda fruit for medicinal applications.
+- Built a machine to separate seed from the fruit called _Behda_, by crushing the fruit between two rollers. Use of machine led to lower processing time, higher output and minimal manual labor.
+
+</div>
+</details>
 
 
 ## Publications
-
-### Patents
-
-**Chahare, N. R.**, Le Roux, A., Roca-Cusachs, P., and Trepat, X. Cell Stretchers: microfluidic device for stretching cells and tissues. European patent application EP25383565.6, filed 30 December 2025.
-
-**Chahare, N. R.**, Pullarkat, P., Vishwakarma, R., and Gundiah, N. [A microscope-mountable fluid shear device](https://patentscope.wipo.int/search/en/detail.jsf?docId=IN213727573). Indian patent 471468 (application IN201641029893), granted 24 November 2023.
 
 ### Articles
 
@@ -68,21 +185,27 @@ class: cv
 
 **Chahare, N.**, Ouzeri, A., Wilson, T., Bal, P. K., Golde, T., Vilanova, G., ..., Trepat, X., & Arroyo, M. (2026). [Multiscale wrinkling and folding dynamics in epithelial shells.](https://doi.org/10.1038/s41586-026-11377-8) Nature, 660, 1038–1046.
 
-**Chahare, N.**, Imamura, C., & Nerurkar, N.L. (2026). [Morphometric analysis reveals that the chick cranial neural tube expands as an active shell.](https://doi.org/10.1016/j.bpr.2026.100280) Biophysical Reports, 100280.
+**Chahare, N.**, Imamura, C., & Nerurkar, N.L. (2026). [Morphometric analysis reveals that the chick cranial neural tube expands as an active shell.](https://doi.org/10.1016/j.bpr.2026.100280) Biophysical Reports, 6(3), 100280.
 
 Ouzeri, A., Kale, S., **Chahare, N.**, Torres-Sanchez, A., Santos-Olivan, D., Trepat, X., & Arroyo, M. (2026). [Theory of multiscale epithelial mechanics under stretch: from active gels to vertex models.](https://doi.org/10.1103/4mx5-t5hx) PRX Life, 4(2), 023022.
 
-Golde, T., Pensalfini, M., **Chahare, N.**, Roca-Cusachs, P., Wiche, G., Charras, G., ... & Trepat, X. (2026). [Dynamics of supracellular keratin bundling and nuclear uncaging in stretched epithelia.](https://doi.org/10.1038/s41567-026-03371-8) Nature Physics
+Golde, T., Pensalfini, M., **Chahare, N.**, Roca-Cusachs, P., ..., Arroyo, M., & Trepat, X. (2026). [Dynamics of supracellular keratin bundling and nuclear uncaging in stretched epithelia.](https://doi.org/10.1038/s41567-026-03371-8) Nature Physics, 22(9), 1436–1445.
 
-Andreu, I. + , Granero-Moya, I. + , **Chahare, N. R.**, Clein, K., Jordàn, M. M., Beedle, A. E., ... & Roca-Cusachs, P. (2022). [Mechanical force application to the nucleus regulates nucleocytoplasmic transport](https://www.nature.com/articles/s41556-022-00927-7). Nature Cell Biology, 24(6), 896-905.
+Andreu, I. + , Granero-Moya, I. + , **Chahare, N. R.**, Clein, K., ... & Roca-Cusachs, P. (2022). [Mechanical force application to the nucleus regulates nucleocytoplasmic transport](https://www.nature.com/articles/s41556-022-00927-7). Nature Cell Biology, 24(6), 896-905.
 
-Andreu, I. + , Falcones, B. + , Hurst, S., **Chahare, N.**, Quiroga, X., Le Roux, A. L., ... & Roca-Cusachs, P. (2021). [The force loading rate drives cell mechanosensing through both reinforcement and cytoskeletal softening](https://www.nature.com/articles/s41467-021-24383-3). Nature Communications, 12(1), 4229.
+Andreu, I. + , Falcones, B. + , Hurst, S., **Chahare, N.**, Quiroga, X., ... & Roca-Cusachs, P. (2021). [The force loading rate drives cell mechanosensing through both reinforcement and cytoskeletal softening](https://www.nature.com/articles/s41467-021-24383-3). Nature Communications, 12(1), 4229.
 
 Chatterjee, A., **Chahare, N. R.**, Kondaiah, P., & Gundiah, N. (2021). [Role of Fiber Orientations in the Mechanics of Bioinspired Fiber-Reinforced Elastomers](https://www.liebertpub.com/doi/10.1089/soro.2019.0191). Soft Robotics, 8(6), 640-650.
 
-Kundanati, L., **Chahare, N. R.**, Jaddivada, S., Karkisaval, A. G., Sridhar, R., Pugno, N. M., & Gundiah, N. (2020). [Cutting mechanics of wood by beetle larval mandibles.](https://doi.org/10.1016/j.jmbbm.2020.104027) Journal of the Mechanical Behavior of Biomedical Materials, 112, 104027.
+Kundanati, L., **Chahare, N. R.**, Jaddivada, S., Karkisaval, A. G., ... & Gundiah, N. (2020). [Cutting mechanics of wood by beetle larval mandibles.](https://doi.org/10.1016/j.jmbbm.2020.104027) Journal of the Mechanical Behavior of Biomedical Materials, 112, 104027.
 
 Equal contribution is indicated by +
+
+### Patents
+
+**Chahare, N. R.**, Le Roux, A., Roca-Cusachs, P., and Trepat, X. Cell Stretchers: microfluidic device for stretching cells and tissues. European patent application EP25383565.6, filed 30 December 2025.
+
+**Chahare, N. R.**, Pullarkat, P., Vishwakarma, R., and Gundiah, N. [A microscope-mountable fluid shear device](https://patentscope.wipo.int/search/en/detail.jsf?docId=IN213727573). Indian patent 471468 (application IN201641029893), granted 24 November 2023.
 
 ### Research software
 
@@ -91,147 +214,162 @@ Equal contribution is indicated by +
 [Force loading-rate analysis code](https://www.nature.com/articles/s41467-021-24383-3)
 
 
-## Research experience
-
-### Postdoctoral fellow, Tissue Biology and Disease Modelling, EMBL Barcelona
-
-Adviser: **Dr. Hannah T. Stuart**, July 2026–Present
-
-**Project: Self-organization of stem cells into neural tube organoids**
-
-- Bringing microengineering and tissue mechanics expertise into a newly established stem cell laboratory, and setting it up from scratch.
-- Training in pluripotent stem cell biology and the self-organization of neural tube organoids.
-
-### Postdoctoral research scientist, Biomedical Engineering, Columbia University
-
-Adviser: **Prof. Nandan Nerurkar**, May 2024–June 2026
-
-**Project: Mechanics of morphogenesis of embryonic brain development**
-
-- Characterized chick embryonic brain morphology across developmental stages using optical clearing, confocal imaging, and 3D segmentation of the cranial neural tube.
-- Developed `spatchcocking`, a 3D-to-2D morphometric framework to map curvature, tissue thickness, and mitotic activity across the cranial neural tube, revealing that the early embryonic brain expands as an active shell.
-- Investigated the relationship between molecular signaling and physical forces, such as pressure and tension, developing lumen-pressure control in the living embryo to alter morphogen patterning.
-
-*Published in [Biophysical Reports 2026](https://doi.org/10.1016/j.bpr.2026.100280).*
-
-### PhD student and Postdoctoral researcher, Institute for Bioengineering of Catalonia, and UPC
-
-Adviser: **Prof. Xavier Trepat** and **Prof. Marino Arroyo**, July 2017–April 2024
-
-**Thesis: [Mechanics of epithelial layers subjected to controlled pressure](https://upcommons.upc.edu/handle/2117/401551) (Grade: cum laude)**
-
-- Developed a microfluidic chip to control epithelial tissue shapes and lumen pressure, enabling investigation of multiscale epithelial mechanics.
-- Implemented an innovative approach to pattern epithelial folds through controlled buckling. 
-- Acquired expertise in cell culture, protein micropatterning, microfluidic device design and fabrication, advanced microscopy, image processing, and cell segmentation.
-
-*Published in [Nature 2026](https://doi.org/10.1038/s41586-026-11377-8), [Nature Physics 2026](https://doi.org/10.1038/s41567-026-03371-8) and [PRX Life 2026](https://doi.org/10.1103/4mx5-t5hx).*
-
-
-**Computational tool for analyzing nuclear to cytoplasmic transport**
-
-- Working in collaboration with **Prof. Pere Roca-Cusachs** and Ion Andreu, developed a MATLAB script to calculate import and export rates of a mechanosensitive protein.
-- Developed a fitting algorithm to elucidate protein mobility with Fluorescence Recovery After Photobleaching (FRAP).
-- Utilized an elegant system of differential equations to analyze data from Fluorescence Loss in Photobleaching (FLIP).
-
-*Published in [Nature Cell Biology 2022](https://www.nature.com/articles/s41556-022-00927-7).*
-
-**Analysis of force loading rates associated with cell mechanosensing**
-
-- Working in collaboration with **Prof. Pere Roca-Cusachs** and Victor Gonzalez-Tarrago, developed a MATLAB script for analyzing atomic force microscopy data from JPK software raw data.
-- Analyzed time-series data from AFM experiments to determine detachment force.
-- Analyzed optical tweezer experiments by fitting curves piecewise linearly to calculate stiffness of the cells.
-
-*Published in [Nature Communications 2021](https://www.nature.com/articles/s41467-021-24383-3).*
-
-
-### Consultant, Macrophysiology Lab, Indian Institute of Science
-
-April–May 2017
-
-**Lizard bite force sensor**
-
-- Fabricated a device with a miniature load cell as a force sensor to measure the bite force of lizards.
-
-
-### Project Associate, Biomechanics Lab, Indian Institute of Science
-
-Adviser: **Prof. Namrata Gundiah**, July 2016–March 2017
-
-**Developing constitutive model of Fiber Reinforced Elastomers (FRE)**
-
-- Computed stresses and strains from uniaxial and biaxial stretching experiments of Polydimethylsiloxane Fiber Reinforced Elastomer. 
-- Modeled experimental results using hyperelastic constitutive equation.
-- Performed constrained optimization using custom built MATLAB program for fitting the experimental results.
-
-*Published in [Soft Robotics 2021](https://www.liebertpub.com/doi/10.1089/soro.2019.0191).*
-
-
-### Masters, Mechanical Engineering, Indian Institute of Science
-
-Adviser: **Prof. Namrata Gundiah**, August 2014–June 2016
-
-Thesis: **Design and fabrication of miniature shear device for cell mechanics**
-
-- Designed a cost-effective system capable of applying uniform shear on cultured cells along with real-time visualization using fluorescence microscopy.
-- Implemented trajectory generation filter based control system in the shear device electronics using MATLAB and Arduino programming.
-- Calibrated the device using fluorescence microscopy and traction force microscopy to test for uniform shear flow conditions. 
-
-*Indian patent [471468](https://patentscope.wipo.int/search/en/detail.jsf?docId=IN213727573), granted 2023.*
-
-**Finite element analysis of coffee white stem borer (CWSB) mandible**
-
-- Created geometry of insect mandible from tomography data using image processing and CAD modeling.
-- Stress and displacement distribution on mandible during wood boring were computed using commercial FEA package, ABAQUS.
-- Stresses on the mandible were used to examine the morphological adaptations that provide distinct mechanical advantages to the insect for cutting purposes.
-
-*Published in [J. Mech. Behav. Biomed. Mater. 2020](https://doi.org/10.1016/j.jmbbm.2020.104027).*
-
-### Undergraduate, Mechanical Engineering, VNIT
-
-Adviser: **Prof. Pramod Padole**, May 2013–April 2014
-
-Thesis: **Design and Fabrication of a Behda (Terminalia bellirica) Cracking Machine**
-
-- The project involved solving a problem faced by the Indian tribal population dealing with processing of behda fruit for medicinal applications.
-- Built a machine to separate seed from the fruit called _Behda_, by crushing the fruit between two rollers. Use of machine led to lower processing time, higher output and minimal manual labor.
-
-
 ## Invited Talks and Presentations
 
-Connecting tissue folding and patterning. Physics Department, University of Barcelona, Barcelona, Spain, November 2026
+<details class="expandable" markdown="1">
+<summary>2026 · Physics Department, University of Barcelona, Spain</summary>
+<div class="expandable-body" markdown="1">
 
-Round table on “ways of seeing”, with Saad Bhamla, Margarita Staykova and César Rodríguez-Emmenegger. NET-QUASI Retreat, Institute for Bioengineering of Catalonia, Barcelona, Spain, September 2026
+“Connecting tissue folding and patterning.” November 2026
 
-“Multiscale wrinkling dynamics in epithelial shells.” NET-QUASI Retreat, Institute for Bioengineering of Catalonia, Barcelona, Spain, September 2026
+</div>
+</details>
 
-“What is epithelial mechanics? And why should we care about it?” Pint of Science talk, New York, USA, May 2025
+<details class="expandable" markdown="1">
+<summary>2026 · NET-QUASI Retreat, IBEC, Barcelona, Spain</summary>
+<div class="expandable-body" markdown="1">
 
-Multiscale dynamics of epithelial shells, Gulmohar: Indian Society of Developmental Biologists' postdoc talk series, November 2024
+“Multiscale wrinkling dynamics in epithelial shells.” September 2026<br>
+Round table on “ways of seeing”, with Saad Bhamla, Margarita Staykova and César Rodríguez-Emmenegger
 
-Mechanics of epithelial shells, International Developmental Mechanics Zoom Seminar Series, November 2024
+</div>
+</details>
 
-Multiscale buckling of epithelial shells. Indian Institute of Science, Bengaluru, India, March 2024 [link](https://mecheng.iisc.ac.in/wp-content/uploads/2024/02/Nimesh.pdf){: .weblink title="Original page"} [archived](https://web.archive.org/web/20240317170602/https://mecheng.iisc.ac.in/wp-content/uploads/2024/02/Nimesh.pdf){: .archived title="Archived copy"}
+<details class="expandable" markdown="1">
+<summary>2025 · Pint of Science, New York, USA</summary>
+<div class="expandable-body" markdown="1">
 
-Shaping epithelia through buckling in pressure-control. Princeton University, Princeton, USA, November 2023
+“What is epithelial mechanics? And why should we care about it?” May 2025
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2024 · Gulmohar, Indian Society of Developmental Biologists' postdoc talk series</summary>
+<div class="expandable-body" markdown="1">
+
+“Multiscale dynamics of epithelial shells.” November 2024
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2024 · International Developmental Mechanics Zoom Seminar Series</summary>
+<div class="expandable-body" markdown="1">
+
+“Mechanics of epithelial shells.” November 2024
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2024 · Indian Institute of Science, Bengaluru, India</summary>
+<div class="expandable-body" markdown="1">
+
+“Multiscale buckling of epithelial shells.” March 2024 [link](https://mecheng.iisc.ac.in/wp-content/uploads/2024/02/Nimesh.pdf){: .weblink title="Original page"} [archived](https://web.archive.org/web/20240317170602/https://mecheng.iisc.ac.in/wp-content/uploads/2024/02/Nimesh.pdf){: .archived title="Archived copy"}
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2023 · Princeton University, Princeton, USA</summary>
+<div class="expandable-body" markdown="1">
+
+“Shaping epithelia through buckling in pressure-control.” November 2023
+
+</div>
+</details>
 
 
 ## Conferences
 
-**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Roca-Cusachs, P., Arroyo, M., and Trepat, X. “Harnessing active viscoelasticity for synthetic epithelial morphogenesis.” XIX Jornada de Biologia Molecular, Catalan Society for Biology, Barcelona, Spain. September 2023
+<details class="expandable" markdown="1">
+<summary>2023 · Catalan Society for Biology, Barcelona</summary>
+<div class="expandable-body" markdown="1">
 
-**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Roca-Cusachs, P., Arroyo, M., and Trepat, X. “Harnessing active viscoelasticity for synthetic epithelial morphogenesis.” German Physics Society, Dresden, Germany. March 26-31, 2023
+“Harnessing active viscoelasticity for synthetic epithelial morphogenesis.”<br>
+**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Roca-Cusachs, P., Arroyo, M., and Trepat, X.<br>
+XIX Jornada de Biologia Molecular, Catalan Society for Biology, Barcelona, Spain. September 2023
 
-**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X. “Shaping epithelia through buckling in pressure-controlled tissue.” World Congress of Biomechanics, Taipei, Taiwan. July 10-14, 2022 
+</div>
+</details>
 
-**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X. “Synthetic epithelial morphogenesis through controlled stretching and buckling.” EMBL-IBEC Conference, Engineering Multicellular Systems, Barcelona, Spain. June 08-10, 2022 
+<details class="expandable" markdown="1">
+<summary>2023 · German Physics Society, Dresden</summary>
+<div class="expandable-body" markdown="1">
 
-**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X. “Synthetic epithelial morphogenesis through controlled stretching and buckling.” EMBO-EMBL Symposium, Mechanobiology in Development and Disease, Heidelberg, Germany. May 15–18, 2022 
+“Harnessing active viscoelasticity for synthetic epithelial morphogenesis.”<br>
+**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Roca-Cusachs, P., Arroyo, M., and Trepat, X.<br>
+German Physics Society, Dresden, Germany. March 26–31, 2023
 
-Chatterjee, A., **Chahare, N. R.**, Kulkarni, A., Kondaiah, P., and Gundiah, N. “Design of a dynamic cell stretcher to quantify responses of fibroblasts to cyclic stretching and TGF-β.” 5th International Conference on Computational and Mathematical Biomedical Engineering, Pittsburgh, Pennsylvania, USA. April 10–12, 2017
+</div>
+</details>
 
-Satone, V., **Chahare, N. R.**, and Padole, P. “Design of pedal operated behda cracking machine using flywheel motor.” Association for Machines and Mechanisms’ Industrial Problems on Machines and Mechanisms (IPRoMM), Nagpur, India. Dec 22–23, 2016
+<details class="expandable" markdown="1">
+<summary>2022 · World Congress of Biomechanics, Taipei</summary>
+<div class="expandable-body" markdown="1">
 
-Abhijith, K. G., **Chahare, N. R.**, Kundanati, L., and Gundiah, N. “Mechanics of the Cuticle of Wood Boring Insects.” Structural Integrity Conference and Exhibition (SICE), Bengaluru, India. July 4–6, 2016
+“Shaping epithelia through buckling in pressure-controlled tissue.”<br>
+**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X.<br>
+World Congress of Biomechanics, Taipei, Taiwan. July 10–14, 2022
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2022 · EMBL-IBEC Conference, Barcelona</summary>
+<div class="expandable-body" markdown="1">
+
+“Synthetic epithelial morphogenesis through controlled stretching and buckling.”<br>
+**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X.<br>
+EMBL-IBEC Conference, Engineering Multicellular Systems, Barcelona, Spain. June 8–10, 2022
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2022 · EMBO-EMBL Symposium, Heidelberg</summary>
+<div class="expandable-body" markdown="1">
+
+“Synthetic epithelial morphogenesis through controlled stretching and buckling.”<br>
+**Chahare, N. R.**, Ouzeri, A., Golde, T., Wilson, T., Arroyo, M., and Trepat, X.<br>
+EMBO-EMBL Symposium, Mechanobiology in Development and Disease, Heidelberg, Germany. May 15–18, 2022
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2017 · Computational and Mathematical Biomedical Engineering, Pittsburgh</summary>
+<div class="expandable-body" markdown="1">
+
+“Design of a dynamic cell stretcher to quantify responses of fibroblasts to cyclic stretching and TGF-β.”<br>
+Chatterjee, A., **Chahare, N. R.**, Kulkarni, A., Kondaiah, P., and Gundiah, N.<br>
+5th International Conference on Computational and Mathematical Biomedical Engineering, Pittsburgh, Pennsylvania, USA. April 10–12, 2017
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2016 · Industrial Problems on Machines and Mechanisms, Nagpur</summary>
+<div class="expandable-body" markdown="1">
+
+“Design of pedal operated behda cracking machine using flywheel motor.”<br>
+Satone, V., **Chahare, N. R.**, and Padole, P.<br>
+Association for Machines and Mechanisms’ Industrial Problems on Machines and Mechanisms (IPRoMM), Nagpur, India. December 22–23, 2016
+
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>2016 · Structural Integrity Conference and Exhibition, Bengaluru</summary>
+<div class="expandable-body" markdown="1">
+
+“Mechanics of the Cuticle of Wood Boring Insects.”<br>
+Abhijith, K. G., **Chahare, N. R.**, Kundanati, L., and Gundiah, N.<br>
+Structural Integrity Conference and Exhibition (SICE), Bengaluru, India. July 4–6, 2016
+
+</div>
+</details>
 
 
 ## Accomplishments
@@ -259,21 +397,29 @@ Abhijith, K. G., **Chahare, N. R.**, Kundanati, L., and Gundiah, N. “Mechanics
 
 ## Mentoring experience
 
-Mentored Chieko Imamura, undergraduate student at Columbia Biomedical Engineering, for studying mechanobiology of brain development. Co-author on the chick cranial neural tube paper, 2024-2026
+<details class="expandable" markdown="1">
+<summary>2024–2026 · Columbia University, New York (3 students)</summary>
+<div class="expandable-body" markdown="1">
 
-Mentored Joseph Yung, undergraduate student at Columbia Biomedical Engineering, in finite element analysis, 2026
+- **Chieko Imamura**, undergraduate student in Biomedical Engineering, for studying mechanobiology of brain development, 2024–2026. *Co-author on [Biophysical Reports 2026](https://doi.org/10.1016/j.bpr.2026.100280).*
+- **Joseph Yung**, undergraduate student in Biomedical Engineering, in finite element analysis, 2026
+- **Kayla Williamson**, undergraduate student in Biomedical Engineering, for designing experimental setups enabling long-term imaging of early chick embryo, 2024
 
-Mentored Kayla Williamson, undergraduate student at Columbia Biomedical Engineering, for designing experimental setups enabling long-term imaging of early chick embryo, 2024
+</div>
+</details>
 
-Mentored Pau Pujol-Vives, a masters student, in developing algorithms to segment 3D microscopy data. Co-author on the epithelial shells preprint, 2023
+<details class="expandable" markdown="1">
+<summary>2018–2024 · Institute for Bioengineering of Catalonia, Barcelona (6 students)</summary>
+<div class="expandable-body" markdown="1">
 
-Mentored Thomas Wilson, PhD student with Prof. Trepat in developing microfluidic device for light sheet microscopy, 2022-2024
+- **Pau Pujol-Vives**, masters student, in developing algorithms to segment 3D microscopy data, 2023. *Co-author on [Nature 2026](https://doi.org/10.1038/s41586-026-11377-8).*
+- **Thomas Wilson**, PhD student with Prof. Trepat, in developing microfluidic device for light sheet microscopy, 2022–2024. *Co-author on [Nature 2026](https://doi.org/10.1038/s41586-026-11377-8).*
+- **Gavin McQuarrie**, student from University of Glasgow, jointly with Anabel-Lise Le Roux, to calibrate and develop stretch system, 2021
+- **Alexandre Garcia-Duran**, summer student in University of Barcelona Internship project, characterizing stiffness of PDMS and developing a microfluidic device for stretching cells/tissues, 2021
+- **Two high school students**, in a project related to 3D epithelia through the Parc Científic de Barcelona's BATX2LAB (Treball de Recerca) program, 2018
 
-Mentored Gavin McQuarrie, student from University of Glasgow, jointly with Anabel-Lise Le Roux to calibrate and develop stretch system, 2021
-
-Undertook Alexandre Garcia-Duran as summer student in University of Barcelona Internship project of characterizing stiffness of PDMS and developing a microfluidic device for stretching cells/tissues, 2021
-
-Trained two high school students in a project related to 3D epithelia at Institute for Bioengineering of Catalonia through the Parc Científic de Barcelona's BATX2LAB (Treball de Recerca) program, 2018.
+</div>
+</details>
 
 
 ## Leadership and Service Activities
@@ -309,20 +455,50 @@ Member of the PhD committee at Institute for Bioengineering of Catalonia. 2017-2
 
 ## Key Proficiencies
 
-### Biology
+<details class="expandable" markdown="1">
+<summary>Biology</summary>
+<div class="expandable-body" markdown="1">
+
 Chick embryology including ex vivo culture (HH3-21) and surgical perturbations of the neural tube (HH11-21), cryosectioning, mammalian cell culture, human pluripotent stem cell culture at BSL-2 and neural tube organoid differentiation, immunofluorescence stainings, protein micropatterning (microcontact printing and photopatterning), hydrogel preparation, 3DISCO clearing, handling epithelial cell lines in the context of in vitro 2D/3D experiments.
 
-### Microscopy
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Microscopy</summary>
+<div class="expandable-body" markdown="1">
+
 Advanced microscopy techniques, including light/fluorescence microscopy, two-photon, spinning disk/laser scanning confocal microscopy, and SPIM light-sheet microscopy. Utilized photobleaching techniques (FRAP, FLIP), along with local photoactivation for optogenetics, and long-term live imaging of deforming tissue.
 
-### Mechanical measurement
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Mechanical measurement</summary>
+<div class="expandable-body" markdown="1">
+
 Traction force microscopy, monolayer stress microscopy, and controlled-pressure and controlled-stretch actuation of living tissue.
 
-### Microfluidics
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Microfluidics</summary>
+<div class="expandable-body" markdown="1">
+
 Experienced in working within microfabrication facilities, involving designing photomasks, photolithography, plasma bonding, 3D printing with a DLP projector, elastomer (PDMS) preparation, and fabrication of frugal microfluidic devices using a desktop cutting machine.
 
-### Design and Analysis
+</div>
+</details>
+
+<details class="expandable" markdown="1">
+<summary>Design and Analysis</summary>
+<div class="expandable-body" markdown="1">
+
 **Programming:** Python, MATLAB, R, FIJI macro, LaTeX. **Image Processing:** Automated segmentation including SAM-family models fine-tuned on own annotated stacks, Napari, Vedo, and 3D analysis pipeline development for large datasets. **Modeling:** Continuum mechanics and finite-element modeling. **3D modeling:** FreeCAD, SolidWorks, Inkscape, Blender, and Keyshot.
+
+</div>
+</details>
 
 
 ## Languages
@@ -330,3 +506,13 @@ Experienced in working within microfabrication facilities, involving designing p
 **Native** &nbsp; : Marathi, Hindi, and English\
 **B1.2** &nbsp;&nbsp;&nbsp;&nbsp; : Catalan\
 **A2** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : Spanish
+
+<script>
+  /* Closed items would be missing from a printed or PDF copy, so open them all for printing */
+  let closedItems = [];
+  addEventListener("beforeprint", () => {
+    closedItems = [...document.querySelectorAll("details.expandable:not([open])")];
+    closedItems.forEach((d) => (d.open = true));
+  });
+  addEventListener("afterprint", () => closedItems.forEach((d) => (d.open = false)));
+</script>

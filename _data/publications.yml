@@ -26,7 +26,7 @@
   authors: "<strong>Chahare, N.</strong>, Imamura, C., & Nerurkar, N. L."
   title: "Morphometric analysis reveals that the chick cranial neural tube expands as an active shell"
   post: 2026-05-20-active-shell
-  venue: "Biophysical Reports, 100280"
+  venue: "Biophysical Reports, 6(3), 100280"
   link: https://doi.org/10.1016/j.bpr.2026.100280
   code: https://github.com/nchahare/spatchcocking
 
@@ -40,15 +40,15 @@
 
 - type: article
   year: 2026
-  authors: "Golde, T., Pensalfini, M., <strong>Chahare, N.</strong>, Roca-Cusachs, P., Wiche, G., Charras, G., &hellip; & Trepat, X."
+  authors: "Golde, T., Pensalfini, M., <strong>Chahare, N.</strong>, Roca-Cusachs, P., &hellip;, Arroyo, M., & Trepat, X."
   title: "Dynamics of supracellular keratin bundling and nuclear uncaging in stretched epithelia"
   post: 2025-08-29-keratin-bundling
-  venue: "Nature Physics"
+  venue: "Nature Physics, 22(9), 1436–1445"
   link: https://doi.org/10.1038/s41567-026-03371-8
 
 - type: article
   year: 2022
-  authors: "Andreu, I.+, Granero-Moya, I.+, <strong>Chahare, N. R.</strong>, Clein, K., Jordàn, M. M., Beedle, A. E., &hellip; & Roca-Cusachs, P."
+  authors: "Andreu, I.+, Granero-Moya, I.+, <strong>Chahare, N. R.</strong>, Clein, K., &hellip; & Roca-Cusachs, P."
   title: "Mechanical force application to the nucleus regulates nucleocytoplasmic transport"
   post: 2022-06-09-flip
   venue: "Nature Cell Biology, 24(6), 896&ndash;905"
@@ -56,7 +56,7 @@
 
 - type: article
   year: 2021
-  authors: "Andreu, I.+, Falcones, B.+, Hurst, S., <strong>Chahare, N.</strong>, Quiroga, X., Le Roux, A. L., &hellip; & Roca-Cusachs, P."
+  authors: "Andreu, I.+, Falcones, B.+, Hurst, S., <strong>Chahare, N.</strong>, Quiroga, X., &hellip; & Roca-Cusachs, P."
   title: "The force loading rate drives cell mechanosensing through both reinforcement and cytoskeletal softening"
   post: 2021-07-21-forcerates
   venue: "Nature Communications, 12(1), 4229"
@@ -72,7 +72,7 @@
 
 - type: article
   year: 2020
-  authors: "Kundanati, L., <strong>Chahare, N. R.</strong>, Jaddivada, S., Karkisaval, A. G., Sridhar, R., Pugno, N. M., & Gundiah, N."
+  authors: "Kundanati, L., <strong>Chahare, N. R.</strong>, Jaddivada, S., Karkisaval, A. G., &hellip; & Gundiah, N."
   title: "Cutting mechanics of wood by beetle larval mandibles"
   post: 2020-12-16-mandiblefea
   venue: "Journal of the Mechanical Behavior of Biomedical Materials, 112, 104027"
